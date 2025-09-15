@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - تطبيق يومياتي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section h3 {
+            color: #764ba2;
+            font-size: 1.2em;
+            margin: 20px 0 10px 0;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .section ul {
+            margin: 15px 0;
+            padding-right: 20px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #667eea20 0%, #764ba220 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid #667eea;
+            margin: 20px 0;
+        }
+
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .contact-info h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .app-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .app-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            color: white;
+            font-size: 24px;
+        }
+
+        .app-details h2 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .app-details p {
+            color: #666;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .app-info {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .app-icon {
+                margin: 0 0 15px 0;
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin: 5px 5px 5px 0;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📖 سياسة الخصوصية</h1>
+            <p>تطبيق يومياتي - حماية خصوصيتك أولويتنا</p>
+        </div>
+
+        <div class="content">
+            <div class="app-info">
+                <div class="app-icon">📱</div>
+                <div class="app-details">
+                    <h2>تطبيق يومياتي</h2>
+                    <p>تطبيق يوميات شخصي آمن ومحمي</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🎯 نظرة عامة</h2>
+                <p>نرحب بك في تطبيق "يومياتي". نحن ملتزمون بحماية خصوصيتك وضمان أمان بياناتك الشخصية. هذه السياسة توضح كيفية جمع واستخدام وحماية المعلومات في تطبيقنا.</p>
+                
+                <div class="highlight">
+                    <strong>مهم جداً:</strong> تطبيق يومياتي لا يجمع أو يرسل أي بيانات شخصية إلى خوادم خارجية. جميع بياناتك محفوظة محلياً على جهازك فقط.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🔒 الخصوصية والأمان</h2>
+                
+                <h3>✅ ما نحميه:</h3>
+                <ul>
+                    <li><strong>يومياتك الشخصية:</strong> جميع النصوص والذكريات التي تكتبها</li>
+                    <li><strong>الإحصائيات:</strong> عدد اليوميات والتواريخ</li>
+                    <li><strong>الإعدادات:</strong> تفضيلات الوضع الليلي والتذكيرات</li>
+                    <li><strong>الوسوم والمفضلة:</strong> تصنيفاتك الشخصية</li>
+                </ul>
+
+                <h3>🛡️ كيف نحمي بياناتك:</h3>
+                <ul>
+                    <li><strong>تخزين محلي:</strong> جميع البيانات محفوظة على جهازك فقط</li>
+                    <li><strong>لا يوجد إنترنت:</strong> التطبيق يعمل بدون اتصال بالإنترنت</li>
+                    <li><strong>لا توجد خوادم:</strong> لا نستخدم خوادم خارجية</li>
+                    <li><strong>تشفير محلي:</strong> البيانات محمية بتشفير الجهاز</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>📱 الأذونات المطلوبة</h2>
+                
+                <h3>🔔 إشعارات (اختياري):</h3>
+                <p>نطلب إذن الإشعارات فقط لإرسال تذكيرات يومية لكتابة يومياتك. يمكنك رفض هذا الإذن والاستمرار في استخدام التطبيق.</p>
+                
+                <h3>⏰ تذكيرات دقيقة (اختياري):</h3>
+                <p>لضمان وصول التذكيرات في الوقت المحدد، قد نطلب إذن التذكيرات الدقيقة. هذا اختياري تماماً.</p>
+
+                <div class="warning">
+                    <strong>ملاحظة:</strong> جميع الأذونات اختيارية. يمكنك استخدام التطبيق بالكامل بدون منح أي أذونات.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🚫 ما لا نجمعه</h2>
+                <ul>
+                    <li>❌ لا نطلب معلومات شخصية (اسم، بريد إلكتروني، رقم هاتف)</li>
+                    <li>❌ لا نتبع موقعك الجغرافي</li>
+                    <li>❌ لا نصل إلى جهات الاتصال أو الصور</li>
+                    <li>❌ لا نستخدم ملفات تعريف الارتباط</li>
+                    <li>❌ لا نشارك بياناتك مع أطراف ثالثة</li>
+                    <li>❌ لا نرسل بيانات إلى خوادم خارجية</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>📊 البيانات المحلية</h2>
+                <p>جميع بياناتك محفوظة في قاعدة بيانات محلية على جهازك باستخدام تقنية Room Database الآمنة:</p>
+                
+                <ul>
+                    <li><strong>يومياتك:</strong> النصوص والتواريخ والأوقات</li>
+                    <li><strong>الإعدادات:</strong> الوضع الليلي، وقت التذكيرات</li>
+                    <li><strong>الوسوم:</strong> تصنيفات المزاج والمواضيع</li>
+                    <li><strong>المفضلة:</strong> اليوميات المهمة</li>
+                    <li><strong>الشارات:</strong> إنجازاتك ومكافآتك</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>🔄 مشاركة البيانات</h2>
+                <p>عندما تختار مشاركة يومية مع الأصدقاء:</p>
+                <ul>
+                    <li>✅ النص فقط يتم مشاركته</li>
+                    <li>✅ لا يتم حفظ المشاركة في أي مكان</li>
+                    <li>✅ المشاركة تتم عبر تطبيقات الجهاز (واتساب، تليجرام، إلخ)</li>
+                    <li>✅ نحن لا نصل إلى محتوى المشاركة</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>👶 خصوصية الأطفال</h2>
+                <p>تطبيق يومياتي مناسب لجميع الأعمار ولا يجمع أي معلومات شخصية. يمكن للأطفال استخدامه بأمان تحت إشراف الوالدين.</p>
+            </div>
+
+            <div class="section">
+                <h2>🔄 تحديثات السياسة</h2>
+                <p>قد نقوم بتحديث هذه السياسة من وقت لآخر. سنقوم بإشعارك بأي تغييرات مهمة عبر تحديث التطبيق.</p>
+                
+                <div class="highlight">
+                    <strong>آخر تحديث:</strong> <span id="lastUpdate"></span>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3>📞 تواصل معنا</h3>
+                <p>إذا كان لديك أي أسئلة حول سياسة الخصوصية أو التطبيق، يمكنك التواصل معنا عبر:</p>
+                <ul>
+                    <li>📧 البريد الإلكتروني: privacy@my-diary-app.com</li>
+                    <li>📱 تقييم التطبيق في المتجر</li>
+                    <li>💬 التعليقات والاقتراحات</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 تطبيق يومياتي. جميع الحقوق محفوظة.</p>
+            <p>نحن ملتزمون بحماية خصوصيتك وأمان بياناتك.</p>
+        </div>
+    </div>
+
+    <script>
+        // إضافة تاريخ آخر تحديث
+        document.getElementById('lastUpdate').textContent = new Date().toLocaleDateString('ar-SA');
+    </script>
+</body>
+</html>
